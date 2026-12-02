@@ -29,3 +29,8 @@
 #   Отметок: 0
 
 # Решение
+n = int(input())
+marks = list(range(500, n + 1, 500))
+
+print(marks)
+print(f"Отметок: {len(marks)}")
