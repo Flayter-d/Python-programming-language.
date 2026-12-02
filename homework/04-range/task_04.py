@@ -33,3 +33,9 @@
 #   Сумма: 500
 
 # Решение
+prices = [120, 80, 450, 45, 990, 300, 75]
+
+for price in prices[::2]:
+    print(price)
+
+print(f"Сумма: {sum(prices[::2])}")
