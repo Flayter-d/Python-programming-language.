@@ -33,3 +33,10 @@
 #   Сумма чётных: 0
 
 # Решение
+n = int(input())
+total = 0
+for _ in range(n):
+    order = int(input())
+    if order % 2 == 0:
+        total += order
+print('Сумма чётных:', total)
