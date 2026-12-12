@@ -30,3 +30,5 @@
 #   [1, 1]
 
 # Решение
+readings = [int(input()) for _ in range(6)]
+print(readings[-2:])
