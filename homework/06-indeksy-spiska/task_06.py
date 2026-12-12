@@ -41,3 +41,11 @@
 #   Дней роста: 0
 
 # Решение
+sales = [int(input()) for _ in range(6)]
+
+count = 0
+for i in range(1, len(sales)):      # начинаем с 1: у дня 0 нет предыдущего
+    if sales[i] > sales[i - 1]:     # строго больше, чем накануне
+        count += 1
+
+print(f"Дней роста: {count}")
