@@ -22,3 +22,10 @@
 #   Номер: 0001
 
 # Решение
+article = input()
+
+year = article[4:8]      # символы с 4 по 7 (год: 4 цифры)
+number = article[9:13]  # символы с 9 по 12 (номер: 4 цифры)
+
+print(f"Год: {year}")
+print(f"Номер: {number}")
