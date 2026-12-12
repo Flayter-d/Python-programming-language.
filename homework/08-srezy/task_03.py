@@ -32,3 +32,5 @@
 #   [9, 7, 5, 3]
 
 # Решение
+revenue = [int(input()) for _ in range(7)]
+print(revenue[::2])
