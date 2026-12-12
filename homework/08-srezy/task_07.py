@@ -38,3 +38,9 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+scores = [int(input()) for _ in range(5)]
+
+middle_scores = scores[1:-1]          # отбрасываем первую и последнюю оценку
+average = sum(middle_scores) / len(middle_scores)
+
+print(f"Итоговая оценка: {average:.2f}")
