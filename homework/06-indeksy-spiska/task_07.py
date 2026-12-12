@@ -41,3 +41,12 @@
 #   Повторов подряд: 5
 
 # Решение
+requests = [int(input()) for _ in range(6)]
+
+count = 0
+# Проходим по индексам от 0 до len(requests) - 2, чтобы i+1 не выходил за границы
+for i in range(len(requests) - 1):
+    if requests[i] == requests[i + 1]:
+        count += 1
+
+print(f"Повторов подряд: {count}")
