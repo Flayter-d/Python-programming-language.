@@ -26,3 +26,12 @@
 #   Призёры: XYZ
 
 # Решение
+results = input()
+
+# Создаём объект среза: берём до 3-го элемента (stop = 3)
+top_three = slice(3)
+
+# Применяем срез к строке — он безопасно работает, даже если букв меньше 3
+prize_winners = results[top_three]
+
+print(f"Призёры: {prize_winners}")
