@@ -41,3 +41,18 @@
 #   [8, 6, 4]
 
 # Решение
+start = int(input())
+stop = int(input())
+step = int(input())
+
+# Создаём объект среза
+s = slice(start, stop, step)
+
+# Выводим параметры среза
+print(f"start: {s.start}")
+print(f"stop: {s.stop}")
+print(f"step: {s.step}")
+
+# Применяем срез к списку [0, 1, ..., 9] и выводим результат
+data = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+print(data[s])
