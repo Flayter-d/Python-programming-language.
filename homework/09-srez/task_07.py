@@ -30,3 +30,13 @@
 #   
 
 # Решение
+n = int(input())
+
+# Создаём объекты срезов согласно формату строки "09:30-11:05 ауд.214"
+start_time = slice(0, 5)    # начало занятия: символы 0–4
+end_time = slice(6, 11)     # конец занятия: символы 6–10
+room = slice(12, None)      # аудитория: с индекса 12 до конца (stop = None)
+
+for _ in range(n):
+    line = input()
+    print(f"{line[room]}: начало {line[start_time]}, конец {line[end_time]}")
