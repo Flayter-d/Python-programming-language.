@@ -29,3 +29,15 @@
 #   С конца:
 
 # Решение
+trainings = input()
+
+# Создаём объекты срезов согласно подсказке
+every_second = slice(None, None, 2)   # каждый второй элемент (индексы 0, 2, 4…)
+reversed_slice = slice(None, None, -1)  # в обратном порядке
+
+# Применяем срезы
+result_every_second = trainings[every_second]
+result_reversed = trainings[reversed_slice]
+
+print(f"Через день: {result_every_second}")
+print(f"С конца: {result_reversed}")
