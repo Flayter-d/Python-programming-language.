@@ -24,3 +24,14 @@
 #   []
 
 # Решение
+cart = []
+
+while True:
+    item = input()
+    if item == "конец":
+        break
+    cart.append(item)
+
+print(cart)
+cart.clear()  # очищаем список «на месте»
+print(cart)
