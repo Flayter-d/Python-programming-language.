@@ -30,3 +30,14 @@
 #   Исходный: [10, 30, 20]
 
 # Решение
+n = int(input())
+results = []
+
+for _ in range(n):
+    results.append(int(input()))
+
+# sorted() возвращает новый отсортированный список, исходный остаётся без изменений
+best_three = sorted(results, reverse=True)[:3]
+
+print(f"Лучшие: {best_three}")
+print(f"Исходный: {results}")
