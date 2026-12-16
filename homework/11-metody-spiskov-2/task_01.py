@@ -26,3 +26,13 @@
 #   []
 
 # Решение
+n = int(input())
+answers = []
+
+for _ in range(n):
+    answers.append(input())
+
+removed_answer = answers.pop()  # убирает последний элемент и возвращает его
+
+print(f"Убран: {removed_answer}")
+print(answers)
