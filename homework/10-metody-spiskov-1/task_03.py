@@ -29,3 +29,15 @@
 #   [101, 102, 103, 999]
 
 # Решение
+warehouse = [101, 102, 103]
+
+count = int(input())
+new_boxes = []
+
+for _ in range(count):
+    box_number = int(input())
+    new_boxes.append(box_number)
+
+warehouse.extend(new_boxes)
+
+print(warehouse)
