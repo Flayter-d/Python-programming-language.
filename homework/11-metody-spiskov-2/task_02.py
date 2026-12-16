@@ -26,3 +26,13 @@
 #   []
 
 # Решение
+n = int(input())
+queue = []
+
+for _ in range(n):
+    queue.append(input())
+
+called_client = queue.pop(0)  # удаляем первый элемент (индекс 0) и сохраняем его
+
+print(f"Вызван: {called_client}")
+print(queue)
