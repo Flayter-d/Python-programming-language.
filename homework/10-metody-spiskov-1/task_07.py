@@ -39,3 +39,20 @@
 #   Всего: 1
 
 # Решение
+# Считываем данные для первого филиала
+count_1 = int(input())
+branch1 = []
+for _ in range(count_1):
+    branch1.append(int(input()))
+
+# Считываем данные для второго филиала
+count_2 = int(input())
+branch2 = []
+for _ in range(count_2):
+    branch2.append(int(input()))
+
+total_items = branch1.copy()     
+total_items.extend(branch2)       
+# Выводим результат
+print(total_items)
+print(f"Всего: {len(total_items)}")
