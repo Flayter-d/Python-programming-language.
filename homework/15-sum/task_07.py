@@ -35,3 +35,11 @@
 #   Дней теплее среднего: 0
 
 # Решение
+n = int(input())
+temps = [int(input()) for _ in range(n)]
+
+average = sum(temps) / n  
+
+count = sum(t > average for t in temps)
+
+print(f"Дней теплее среднего: {count}")
