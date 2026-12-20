@@ -26,3 +26,9 @@
 #   Комментарий: 0
 
 # Решение
+comment = input()
+
+if comment:  # пустая строка — это False, непустая — True
+    print(f"Комментарий: {comment}")
+else:
+    print("Без комментария")
