@@ -35,3 +35,15 @@
 #   Пустых позиций нет
 
 # Решение
+n = int(input())
+
+has_empty = False  
+
+for i in range(1, n + 1):
+    stock = int(input())
+    if stock == 0:
+        print(i)
+        has_empty = True
+
+if not has_empty:
+    print("Пустых позиций нет")
