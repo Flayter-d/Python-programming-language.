@@ -30,3 +30,14 @@
 #   Обычная очередь
 
 # Решение
+n = int(input())
+
+if n == 0:
+    print("Обычная очередь")
+else:
+    first_mark = input() 
+    
+    if first_mark == "срочно":
+        print("Начать со срочного")
+    else:
+        print("Обычная очередь")
