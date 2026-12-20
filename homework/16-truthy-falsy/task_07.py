@@ -35,3 +35,13 @@
 #   Все ответы пустые
 
 # Решение
+n = int(input())
+
+for i in range(1, n + 1):
+    answer = input()
+    if answer:  # непустая строка — это True
+        print(f"Первый ответ: №{i}, {answer}")
+        break
+else:
+    #  выполнится только если цикл завершился без break
+    print("Все ответы пустые")
