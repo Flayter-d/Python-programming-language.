@@ -26,3 +26,9 @@
 #   В наличии: 1
 
 # Решение
+stock = int(input())
+
+if stock:  # в Python 0 — это False, любое другое число — True
+    print(f"В наличии: {stock}")
+else:
+    print("Товар закончился")
