@@ -25,3 +25,12 @@
 #   [70]
 
 # Решение
+n = int(input())
+times = []
+
+for _ in range(n):
+    t = int(input())
+    times.append(t)
+
+times.reverse()      
+print(times)    
