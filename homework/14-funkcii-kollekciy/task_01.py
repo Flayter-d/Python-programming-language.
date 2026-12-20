@@ -32,3 +32,11 @@
 #   
 
 # Решение
+n = int(input())
+queue = []
+
+for _ in range(n):
+    queue.append(input())
+
+for index, name in enumerate(queue, start=1):
+    print(f"{index}. {name}")
