@@ -30,3 +30,6 @@
 #   Общий вес: 0.00 кг
 
 # Решение
+n = int(input())
+total_weight = sum(float(input()) for _ in range(n))
+print(f"Общий вес: {total_weight:.2f} кг")
