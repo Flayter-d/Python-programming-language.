@@ -34,3 +34,12 @@
 #   Пятёрок: 0
 
 # Решение
+n = int(input())
+
+
+is_five = [int(input()) == 5 for _ in range(n)]
+
+
+count_fives = sum(is_five)
+
+print(f"Пятёрок: {count_fives}")
